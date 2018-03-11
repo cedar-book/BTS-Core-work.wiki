@@ -36,7 +36,7 @@
 * Added `withdraw_permission` API calls #676
 * Added API's to get `withdraw_permission` objects related to an account #611
 * Added Output Boost and OpenSSL Version #579
-* Added Ssl, Boost and websocket to Version commands #610
+* Added SSL, Boost and websocket to Version commands #610
 * Replaced readline library, Issue 673 #685 (-for peer review. Submitted a PR to fc repo: bitshares/bitshares-fc#16 #17.)
 * Fixed cull-small issue in `check_call_orders` #697
 * Fixed broken HTTP headers in Elasticsearch requests #653
