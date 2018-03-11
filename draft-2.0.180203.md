@@ -1,17 +1,32 @@
 # ****draft****
+**open items**
+* JSON fix #714
+* Cherry-pick websocketpp fix for Linux kernel higher than 4.4.0 #701
+* New plugin and API: grouped orders #639
+* Replace readline library #673 (-bitshares/bitshares-fc#14)
+* object_database created outside of witness data directory when witness_node is started with `--replay` #436
+* Review all new FC_ASSERT added to next milestone #678
+* Improve performance of `get_account_history` API #613
+
+----
+
+
 # ---- Core Release 2.0.180203
+@oxarbitrage release this on...
+
 
 ### Assets
-
+- BitShares-Core-2.0.180203
+- Source code(zip)
+- Source code(tar.gz)
 
 
 ## Critical Bug Fixes
 * Changed 'get_account_history' API call #628 (for issue #613)
 * Fixed CLI `account_update` related commands #576
 * Fixed `fee_refund_test fails` #615
+* Implemented grouped orders API plugin #662
 * Port plugin sanitization code from Steem to BitShares #468 #660
-* Implement grouped orders API plugin #662
-
 
 
 
@@ -21,7 +36,7 @@
 * Added API's to get `withdraw_permission` objects related to an account #611
 * Added Output Boost and OpenSSL Version #579
 * Added Ssl, Boost and websocket to Version commands #610
-* Replace readline library, Issue 673 #685 (-for peer review. Submitted a PR to fc repo: bitshares/bitshares-fc#16 #17.)
+* Replaced readline library, Issue 673 #685 (-for peer review. Submitted a PR to fc repo: bitshares/bitshares-fc#16 #17.)
 * Fixed cull-small issue in `check_call_orders` #697
 * Fixed broken HTTP headers in Elasticsearch requests #653
 * Fixed #436 object_database created outside of witness data directory #689
@@ -49,5 +64,6 @@
 
 
 ## SHA256 Checksum
+* `BitShares-Core-2.0.180203-x64--cli-tools.zip `: Windows 
 
 
