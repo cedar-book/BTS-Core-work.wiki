@@ -1,4 +1,4 @@
-# ****draft****
+## ****Draft****
 **open items**
 * JSON fix #714
 * Cherry-pick websocketpp fix for Linux kernel higher than 4.4.0 #701
@@ -11,7 +11,7 @@
 ----
 
 
-# ---- Core Release 2.0.180203
+# BitShares Core Release 2.0.180203
 @oxarbitrage release this on...
 
 
