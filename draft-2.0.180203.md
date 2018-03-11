@@ -1,5 +1,5 @@
 # ****draft****
-# BitShares Core Release 2.0.180203
+# ---- Core Release 2.0.180203
 
 ### Assets
 
