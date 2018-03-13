@@ -1,11 +1,9 @@
 ## ****Draft****
 
 **open items**
+* failing test cases in intense/block_tests.cpp #565
+* changes to intense block_tests #718
 * JSON fix #714
-* Cherry-pick websocketpp fix for Linux kernel higher than 4.4.0 #701
-* New plugin and API: grouped orders #639
-* Replace readline library #673 (-bitshares/bitshares-fc#14)
-* object_database created outside of witness data directory when witness_node is started with `--replay` #436
 * Review all new FC_ASSERT added to next milestone #678
 * Improve performance of `get_account_history` API #613
 
@@ -27,6 +25,7 @@
 * Added `broadcast_transaction` method for broadcasting transaction signed by … #656
 * Added Output Boost and OpenSSL Version #579
 * Added SSL, Boost and websocket to Version commands #610
+* Added New plugin and API: grouped orders #639
 * Added `withdraw_permission` API calls #676
 * Changed 'get_account_history' API call #628 (for issue #613)
 * Implemented grouped orders API plugin #662
@@ -37,13 +36,16 @@
 ## Bugfixes
 * Fixed #436 object_database created outside of witness data directory #689
 * Fixed broken HTTP headers in Elasticsearch requests #653
+* Fixed Cherry-pick websocketpp for Linux kernel higher than 4.4.0 #701
 * Fixed CLI `account_update` related commands #576
 * Fixed cull-small issue in `check_call_orders` #697
 * Fixed `fee_refund_test fails` #615
+* Fixed object_database created outside of witness data directory when witness_node is started with `--replay` #436
 * Fixed some more code sanitizer errors #644
 
 ## Other changes
 * Replaced readline library, Issue 673 #685 (-for peer review. Submitted a PR to fc repo: bitshares/bitshares-fc#16 #17.)
+* Replace readline library #673 (-bitshares/bitshares-fc#14)
 * Removed unused transaction_object.cpp #667
 * Removed `by_feed_expiration` index from `asset_bitasset_data_object` #652
 * Removed unused index.cpp file #638
@@ -59,7 +61,6 @@
 * @aautushka 
 * @ihla
 * @marcialvieira
-
 
 
 ## SHA256 Checksum
