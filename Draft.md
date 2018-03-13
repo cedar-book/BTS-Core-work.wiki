@@ -178,8 +178,7 @@ signing blocks on a single node.
           it. With the ``p2p-endpoint = 0.0.0.0:11010`` being accessible
           from the internet, this node can be used as seed node.
 
-Embedding the Genesis block (optional)
-**************************************
+### Embedding the Genesis block (optional)
 
 Now that we have the blockchain established and the used correct genesis
 block, we can have it embedded into the binaries directly. For that
