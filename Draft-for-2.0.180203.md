@@ -1,12 +1,15 @@
 ## ****Draft****
 
 **open items**
-* failing test cases in intense/block_tests.cpp #565
-* changes to intense block_tests #718
+* Fix #721 disconnect a peer due to request timeout #722
+* Bug in terminate_inactive_connections_loop function in node.cpp #721
+* Cleanup HF409 related code #712
 * JSON fix #714
 * Review all new FC_ASSERT added to next milestone #678
 * Improve performance of `get_account_history` API #613
 
+** closed **
+* failing test cases in intense/block_tests.cpp #565 <-- closed by #718
 ----
 
 
@@ -44,6 +47,7 @@
 * Fixed some more code sanitizer errors #644
 
 ## Other changes
+* Changed to intense block_tests #718
 * Replaced readline library, Issue 673 #685 (-for peer review. Submitted a PR to fc repo: bitshares/bitshares-fc#16 #17.)
 * Replace readline library #673 (-bitshares/bitshares-fc#14)
 * Removed unused transaction_object.cpp #667
