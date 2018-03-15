@@ -1,4 +1,4 @@
-(draft - practice)
+## --- DRAFT ---
 
 Where can I get samples?
  -->> add ``get_full_accounts`` and ``get_objects`` subscription samples.
