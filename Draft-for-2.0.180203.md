@@ -1,6 +1,8 @@
 ## ****Draft****
 
 **open items**
+* Ignore `notify_remove_create` parameter in `set_subscribe_callback` API #725
+* Update serialization for extension class #723
 * Fix #721 disconnect a peer due to request timeout #722
 * Bug in terminate_inactive_connections_loop function in node.cpp #721
 * Cleanup HF409 related code #712
