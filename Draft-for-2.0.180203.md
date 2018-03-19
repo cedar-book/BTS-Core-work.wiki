@@ -1,14 +1,11 @@
 ## ****Draft****
 
 **open items**
-* Ignore `notify_remove_create` parameter in `set_subscribe_callback` API #725
+
 * Update serialization for extension class #723
-* Fix #721 disconnect a peer due to request timeout #722
-* Bug in terminate_inactive_connections_loop function in node.cpp #721
-* Cleanup HF409 related code #712
+* Improve performance of `get_account_history` API #613
 * JSON fix #714
 * Review all new FC_ASSERT added to next milestone #678
-* Improve performance of `get_account_history` API #613
 
 ** closed **
 * failing test cases in intense/block_tests.cpp #565 <-- closed by #718
@@ -27,12 +24,16 @@
 
 ## Features and Improvements
 * Added API's to get `withdraw_permission` objects related to an account #611
+* Added application option to disable `notify_remove_create` parameter in `set_subscribe_callback` API #725
+* Added assertion messages in account evaluator. #736
 * Added `broadcast_transaction` method for broadcasting transaction signed by … #656
+* Added get_top_markets #737
+* Added `get_top_markets` API #512
 * Added Output Boost and OpenSSL Version #579
 * Added SSL, Boost and websocket to Version commands #610
 * Added New plugin and API: grouped orders #639
 * Added `withdraw_permission` API calls #676
-* Changed 'get_account_history' API call #628 (for issue #613)
+* Changed `get_account_history` API call #628 (for issue #613)
 * Implemented grouped orders API plugin #662
 * Issue491: Minor delta_debt amount check issue in `call_order_update_evaluator` #609
 * Partially fixed Issue #151: CLI account caching #640
@@ -44,8 +45,11 @@
 * Fixed Cherry-pick websocketpp for Linux kernel higher than 4.4.0 #701
 * Fixed CLI `account_update` related commands #576
 * Fixed cull-small issue in `check_call_orders` #697
+* Fixed #721 disconnect a peer due to request timeout #722
+  -  Bug in terminate_inactive_connections_loop function in node.cpp #721
 * Fixed `fee_refund_test fails` #615
 * Fixed object_database created outside of witness data directory when witness_node is started with `--replay` #436
+* Fixed outdated header comments in egenesis_brief.cpp.tmpl and egenesis_full.cpp.tmpl #728
 * Fixed some more code sanitizer errors #644
 
 ## Other changes
