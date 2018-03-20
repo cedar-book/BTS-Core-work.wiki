@@ -1,17 +1,5 @@
 ## ****Draft****
 
-**open items**
-
-* Update serialization for extension class #723
-* Improve performance of `get_account_history` API #613
-* JSON fix #714
-* Review all new FC_ASSERT added to next milestone #678
-
-** closed **
-* failing test cases in intense/block_tests.cpp #565 <-- closed by #718
-----
-
-
 # BitShares Core Release 2.0.180203
 @oxarbitrage release this on...
 
@@ -38,6 +26,7 @@
 * Added New plugin and API: grouped orders #639
 * Added `withdraw_permission` API calls #676
 * Changed `get_account_history` API call #628 (for issue #613)
+* Enabled Travis-CI for develop branch #748
 * Implemented grouped orders API plugin #662
 * Issue491: Minor delta_debt amount check issue in `call_order_update_evaluator` #609
 * Partially fixed Issue #151: CLI account caching #640
